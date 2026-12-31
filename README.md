@@ -15,16 +15,3 @@ irm https://get.torqbit.com/install.ps1 | iex         # Windows (PowerShell)
 
 The scripts download Torqbit from the [GitHub releases](https://github.com/torqbit/torqbit/releases) and verify its SHA-256 checksum. A new release needs no change here.
 
-## Hosting
-
-DigitalOcean App Platform, as a static site with output directory `public`, deployed on every push to `main`. DNS: a `CNAME` record for `get` at Namecheap pointing to the app's `.ondigitalocean.app` address.
-
-## Updating
-
-The scripts live in [`scripts/`](https://github.com/torqbit/torqbit/tree/main/scripts) of the main repository. Copy them here after a change:
-
-```bash
-cp ../torqbit-os/scripts/install.sh public/install.sh
-cp ../torqbit-os/scripts/install.sh public/index.html
-cp ../torqbit-os/scripts/install.ps1 public/install.ps1
-```
