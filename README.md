@@ -16,17 +16,3 @@ irm https://get.torqbit.com/install.ps1 | iex         # Windows (PowerShell)
 | `docs/.nojekyll` | serve the files as they are, without Jekyll |
 
 The scripts download Torqbit from the [GitHub releases](https://github.com/torqbit/torqbit/releases) and verify its SHA-256 checksum. A new release needs no change here.
-
-## Hosting
-
-GitHub Pages, from the `docs/` folder of `main`, so every push publishes. DNS: a `CNAME` record for `get` at Namecheap pointing to `torqbit.github.io`, with **Enforce HTTPS** on in Settings → Pages.
-
-## Updating
-
-The scripts live in [`scripts/`](https://github.com/torqbit/torqbit/tree/main/scripts) of the main repository. Copy them here after a change:
-
-```bash
-cp ../torqbit-os/scripts/install.sh docs/install.sh
-cp ../torqbit-os/scripts/install.sh docs/index.html
-cp ../torqbit-os/scripts/install.ps1 docs/install.ps1
-```
